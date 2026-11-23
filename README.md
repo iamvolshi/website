@@ -3,13 +3,14 @@
 Live on `main` since 2026-11-12. The previous site is preserved
 whole under `old/`. This root is the new unified site, built from the
 Stitch export with every invented number/ID/hash/version stripped by
-hand and verified by grep (see GOAL.md in the assistant's notes).
+hand and verified by grep.
 
 - `/` landing page (hero-face splash; click goes to `/home/`).
 - `/home/`, `/the-system/`, `/katie/`, `/research/` (research + invest
   sections), `/invest/` redirects to `/research/#invest`.
 - `/mobile/*` mirrors for narrow viewports; desktop pages redirect
   there under 768px.
+- `/fr/` mirrors carry the French versions of the same pages.
 - `stitch-variants/` holds superseded Stitch generations, kept for
   reference. One stale variant (home_1) was excluded: it was the only
   file containing invented research-paper titles.
