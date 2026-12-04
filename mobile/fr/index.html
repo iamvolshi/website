@@ -7,9 +7,9 @@
  }
  </style>
  <link rel="icon" type="image/png" href="/assets/img/volshi-favicon.png">
-</head><body class="bg-ground-deep font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-ground-deep/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.45)]"><div class="h-16 px-space-sm flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="flex flex-col"><div class="flex items-center gap-1.5"><img src="../../assets/img/volshilogowhite.png" alt="VOLSHi" class="h-8 w-auto object-contain"></div></div></div><div class="flex items-center gap-space-xs"><div class="px-2 py-1 rounded bg-surface-container-high/60 backdrop-blur-md flex items-center gap-1.5"><span class="material-symbols-outlined text-primary text-[14px]">verified</span><span class="font-telemetry-cell text-telemetry-cell text-primary">10.5281/zenodo.23198458</span></div><a id="lang-switch" href="/mobile/" onclick="try{localStorage.setItem('volshi-lang','en')}catch(e){}" class="px-2 py-1 rounded bg-surface-container-high/60 backdrop-blur-md font-telemetry-cell text-telemetry-cell text-primary" aria-label="English version" lang="en">EN</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-ground-deep"><div class="px-space-sm pt-space-xs"><div class="flex items-center justify-between py-space-xs"><span class="font-telemetry-cell text-telemetry-cell uppercase tracking-widest text-on-surface-variant/70">VOLSHi</span><span class="font-telemetry-code text-telemetry-code text-primary/80 uppercase">Accueil</span></div></div><div class="flex flex-col w-full">
+</head><body class="bg-ground-deep font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-ground-deep/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.45)]"><div class="h-16 px-space-sm flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="flex flex-col"><div class="flex items-center gap-1.5"><img src="../../assets/img/volshilogowhite.png" alt="VOLSHi" class="h-8 w-auto object-contain"></div></div></div><div class="flex items-center gap-space-xs"><div class="px-2 py-1 rounded bg-surface-container-high/60 backdrop-blur-md flex items-center gap-1.5"><span class="material-symbols-outlined text-primary text-[14px]">verified</span><span class="font-telemetry-cell text-telemetry-cell text-primary">10.5281/zenodo.23198458</span></div><a id="lang-switch" href="/mobile/" onclick="try{localStorage.setItem('volshi-lang','en')}catch(e){}" class="px-2 py-1 rounded bg-surface-container-high/60 backdrop-blur-md font-telemetry-cell text-telemetry-cell text-primary" aria-label="English version" lang="en">EN</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-ground-deep" style="padding-top:calc(4rem + env(safe-area-inset-top,0px));padding-bottom:calc(5rem + env(safe-area-inset-bottom,0px))"><div class="px-space-sm pt-space-xs"><div class="flex items-center justify-between py-space-xs"><span class="font-telemetry-cell text-telemetry-cell uppercase tracking-widest text-on-surface-variant/70">VOLSHi</span><span class="font-telemetry-code text-telemetry-code text-primary/80 uppercase">Accueil</span></div></div><div class="flex flex-col w-full">
 <!-- SECTION 1: HERO -->
-<section class="relative overflow-hidden flex flex-col px-space-sm pt-space-md pb-space-lg">
+<section class="relative overflow-hidden flex flex-col px-space-sm pt-space-sm pb-space-lg">
 <div class="absolute inset-0 pointer-events-none" aria-hidden="true" style="background-image:url('../../assets/img/hero-face.jpg');background-size:cover;background-repeat:no-repeat;background-position:center 12%;"></div>
 <div class="absolute inset-0 pointer-events-none" aria-hidden="true" style="background:linear-gradient(180deg,rgba(6,6,8,.85) 0%,rgba(6,6,8,.50) 30%,rgba(6,6,8,.15) 45%,rgba(6,6,8,.08) 60%,rgba(6,6,8,.08) 100%);"></div>
 <canvas id="sparkle-canvas" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;"></canvas>
@@ -26,15 +26,26 @@
  </p>
 </div>
 <!-- Size receipts -->
-<div class="relative z-10 mt-space-md flex flex-col gap-2">
+<div class="relative z-10 mt-3 flex flex-col gap-1.5">
 <span class="font-telemetry-cell text-telemetry-cell uppercase tracking-widest text-primary">Les reçus</span>
-<div class="grid grid-cols-2 gap-2">
-<div class="rounded-lg bg-surface-container-low p-3"><div class="font-telemetry-cell text-primary font-bold">99,27 % plus petit</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">Bloc 64, compacté, banc · 15 273 octets</div></div>
-<div class="rounded-lg bg-surface-container-low p-3"><div class="font-telemetry-cell text-primary font-bold">98,55 % plus petit</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">Bloc 32, registre conservé, banc · 30 451 octets</div></div>
-<div class="rounded-lg bg-surface-container-low p-3"><div class="font-telemetry-cell text-primary font-bold">81,8 % plus petit</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">À 1 milliard de valeurs de poids, vs dense 16 bits complet</div></div>
-<div class="rounded-lg bg-surface-container-low p-3"><div class="font-telemetry-cell text-primary font-bold">Moins de 100 Mo</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">Modèle à 10¹², projeté depuis la courbe mesurée · bande de 61 à 99 Mo · exécution scellée à venir</div></div>
+<div class="grid grid-cols-2 gap-1.5">
+<div class="rounded-lg bg-surface-container-low p-1.5"><div class="font-telemetry-cell text-primary font-bold">99,27 % plus petit</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">Bloc 64, compacté, banc · 15 273 octets</div></div>
+<div class="rounded-lg bg-surface-container-low p-1.5"><div class="font-telemetry-cell text-primary font-bold">98,55 % plus petit</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">Bloc 32, registre gardé, banc · 30 451 octets</div></div>
+<div class="rounded-lg bg-surface-container-low p-1.5"><div class="font-telemetry-cell text-primary font-bold">81,8 % plus petit</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">À 1 milliard de valeurs de poids, vs dense 16 bits complet</div></div>
+<div class="rounded-lg bg-surface-container-low p-1.5"><div class="font-telemetry-cell text-primary font-bold">Moins de 100 Mo</div><div class="font-telemetry-cell text-telemetry-cell text-on-surface-variant pt-1">Modèle à 10¹², projeté de la courbe mesurée · 61 à 99 Mo · exécution scellée à venir</div></div>
 </div>
-<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Chaque ligne face au dense 16 bits complet. Les lignes du banc sont à 1024 de large ; la ligne à 1 milliard est l'exécution scellée. Le « meilleur » est mesuré aussi : devant le dense à 100M, 200M et 1B, sur les deux graines, même entraînement des deux côtés.</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Chaque ligne face au dense 16 bits complet ; banc à 1024 de large, 1 milliard scellé. Le « meilleur » est mesuré aussi : devant le dense à 100M, 200M et 1B, deux graines, même entraînement des deux côtés.</p>
+</div>
+<!-- CTAs -->
+<div class="relative z-10 flex flex-col gap-2 mt-3">
+<a class="w-full flex items-center justify-center gap-2 py-3 px-space-md rounded-lg bg-primary text-on-primary font-headline-md text-[15px] font-semibold tracking-wide transition-transform active:scale-[0.98] shadow-lg shadow-primary/10" href="/mobile/research/fr/">
+<span>Voir les preuves</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="w-full flex items-center justify-center gap-1.5 py-1 font-telemetry-cell text-telemetry-cell tracking-wider uppercase text-on-surface-variant" href="#pitch-deck">
+<span class="material-symbols-outlined text-[14px]">download</span>
+<span>Deck de présentation (PDF)</span>
+</a>
 </div>
 <!-- Real K-record receipt -->
 <div class="mt-space-md rounded-xl bg-surface-container-low p-space-sm shadow-md relative overflow-hidden">
@@ -54,18 +65,6 @@
 <p class="text-on-surface-variant text-[11px] leading-relaxed">KID …AAAAAAAAAAN · Véritable exécution intermédiaire, 19 oct. 2026. Données de démo, vrai registre.</p>
 </div>
 </div>
-<!-- CTAs -->
-<div class="relative z-10 flex flex-col gap-2.5 mt-space-md">
-<a class="w-full flex items-center justify-center gap-2 py-3 px-space-md rounded-lg bg-primary text-on-primary font-headline-md text-[15px] font-semibold tracking-wide transition-transform active:scale-[0.98] shadow-lg shadow-primary/10" href="/mobile/research/fr/">
-<span>Voir les preuves</span>
-<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-</a>
-<a class="w-full flex items-center justify-center gap-1.5 py-1 font-telemetry-cell text-telemetry-cell tracking-wider uppercase text-on-surface-variant" href="#pitch-deck">
-<span class="material-symbols-outlined text-[14px]">download</span>
-<span>Deck de présentation (PDF)</span>
-</a>
-</div>
-<!-- Reçus de taille -->
 <!-- Ticker Stream -->
 <div class="relative z-10 mt-space-md rounded-lg bg-surface-container-lowest p-2 overflow-x-auto scrollbar-none">
 <div class="flex items-center gap-2 whitespace-nowrap font-telemetry-cell text-telemetry-cell text-on-surface-variant">
