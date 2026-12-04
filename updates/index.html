@@ -146,6 +146,7 @@
  msg.textContent=(state==='check-inbox')
  ? 'Almost there. Check your inbox and click the confirmation link to finish signing up. If it does not arrive in a few minutes, check spam.'
  : 'You are confirmed. Welcome to VOLSHi Updates.';
+ msg.scrollIntoView({block:'center'});
  }
  }
  var nav=document.getElementById('updates-nav');
