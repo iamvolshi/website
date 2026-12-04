@@ -1,0 +1,162 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+ <meta charset="utf-8">
+ <meta content="width=device-width, initial-scale=1.0" name="viewport">
+ <title>VOLSHi Updates</title>
+ <meta name="description" content="Get VOLSHi updates: measured results, releases, and first checks, sent when there is something real to report.">
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="VOLSHi">
+ <meta property="og:url" content="https://volshi.com/updates/">
+ <meta property="og:title" content="VOLSHi Updates">
+ <meta property="og:description" content="Get VOLSHi updates: measured results, releases, and first checks, sent when there is something real to report.">
+ <meta property="og:image" content="https://volshi.com/assets/img/og-card.jpg">
+ <link href="https://fonts.googleapis.com" rel="preconnect">
+ <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+ <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&amp;display=swap" rel="stylesheet">
+ <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+ <script>
+ tailwind.config = {
+ darkMode: "class",
+ theme: {
+ extend: {
+ colors: {
+ "ground-deep": "#060607",
+ "ground-subtle": "#0c0c0e",
+ "surface-dark": "#121215",
+ "primary": "#e6c364",
+ "deep-gold": "#c9a84c",
+ "paper-light": "#F5F2ED",
+ "on-surface": "#e5e2e1",
+ "on-surface-variant": "#d0c5b2"
+ },
+ fontFamily: {
+ "serif": ["Newsreader", "serif"],
+ "mono": ["IBM Plex Mono", "monospace"],
+ "sans": ["Inter", "sans-serif"]
+ }
+ }
+ }
+ }
+ </script>
+ <style>
+ body { background-color: #060607; }
+ .bg-grid {
+ background-size: 32px 32px;
+ background-image:
+ linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+ linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+ }
+ .no-scrollbar::-webkit-scrollbar { display: none; }
+ .no-scrollbar { scrollbar-width: none; }
+ .nav-fade { -webkit-mask-image: linear-gradient(to right, black calc(100% - 28px), transparent); mask-image: linear-gradient(to right, black calc(100% - 28px), transparent); }
+ .nav-fade:focus-within { -webkit-mask-image: none; mask-image: none; }
+ </style>
+ <link rel="icon" type="image/png" href="/assets/img/volshi-favicon.png">
+</head>
+<body class="bg-ground-deep font-sans text-on-surface antialiased selection:bg-primary selection:text-black min-h-screen relative overflow-x-hidden">
+
+ <div class="fixed inset-0 pointer-events-none bg-grid opacity-60 z-0"></div>
+
+ <header class="relative z-10 w-full border-b border-white/[0.08] bg-[#060607]/90">
+ <div class="max-w-7xl mx-auto px-6 lg:px-12 py-2 flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
+ <a href="/home/" class="inline-flex items-center min-h-[44px]"><img src="../assets/img/volshilogowhite.png" alt="VOLSHi" class="h-9 w-auto object-contain block"></a>
+ <nav id="updates-nav" class="flex items-center gap-x-4 overflow-x-auto no-scrollbar max-w-full">
+ <a class="inline-flex shrink-0 items-center min-h-[44px] px-1 text-[13px] tracking-wide whitespace-nowrap text-on-surface-variant hover:text-paper-light transition-colors" href="/home/">Home</a>
+ <a class="inline-flex shrink-0 items-center min-h-[44px] px-1 text-[13px] tracking-wide whitespace-nowrap text-on-surface-variant hover:text-paper-light transition-colors" href="/the-system/">The System</a>
+ <a class="inline-flex shrink-0 items-center min-h-[44px] px-1 text-[13px] tracking-wide whitespace-nowrap text-on-surface-variant hover:text-paper-light transition-colors" href="/katie/">KATIE</a>
+ <a class="inline-flex shrink-0 items-center min-h-[44px] px-1 text-[13px] tracking-wide whitespace-nowrap text-on-surface-variant hover:text-paper-light transition-colors" href="/research/">Research</a>
+ <a class="inline-flex shrink-0 items-center min-h-[44px] px-1 text-[13px] tracking-wide whitespace-nowrap text-on-surface-variant hover:text-paper-light transition-colors" href="/invest/">Invest</a>
+ <a class="inline-flex shrink-0 items-center min-h-[44px] px-1 text-[13px] tracking-wide whitespace-nowrap text-on-surface-variant hover:text-paper-light transition-colors" href="/home/#contact">Contact</a>
+ </nav>
+ </div>
+ </header>
+
+ <main class="relative z-10 w-full">
+ <section class="w-full py-16 lg:py-24">
+ <div class="max-w-7xl mx-auto px-6 lg:px-12">
+ <div class="max-w-3xl flex flex-col gap-10">
+
+ <div class="flex flex-col gap-5">
+ <div class="flex items-center gap-3">
+ <span class="inline-block w-2 h-2 rounded-full bg-primary"></span>
+ <span class="font-mono text-[12px] uppercase tracking-[0.22em] text-primary font-semibold">VOLSHi Updates</span>
+ </div>
+ <h1 class="font-serif text-[42px] sm:text-5xl lg:text-6xl text-paper-light tracking-tight leading-[1.08]">Get VOLSHi updates</h1>
+ <p class="text-base sm:text-lg text-on-surface-variant leading-relaxed">VOLSHi builds the trust layer for AI: an append-only record of what a machine believed, when, and why it acted.</p>
+ <p class="text-base sm:text-lg text-on-surface-variant leading-relaxed">This list carries the work as it lands. Measured results, releases, and first checks. Sent only when there is something real to report. No noise.</p>
+ </div>
+
+ <div id="subscribe" class="border border-white/10 bg-surface-dark p-6 sm:p-8 flex flex-col gap-5">
+ <form id="updates-form-page" action="https://buttondown.com/api/emails/embed-subscribe/volshi" method="post" class="relative flex flex-col gap-3">
+ <label for="updates-email-page" class="font-mono text-[11px] uppercase tracking-[0.18em] text-on-surface-variant">Email address</label>
+ <div class="flex flex-col sm:flex-row gap-3">
+ <input id="updates-email-page" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com" aria-describedby="updates-msg-page" class="w-full min-h-[48px] px-4 text-base bg-ground-subtle border border-white/[0.14] text-paper-light placeholder:text-on-surface-variant/70 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/60">
+ <button type="submit" class="inline-flex shrink-0 items-center justify-center min-h-[48px] px-7 bg-primary text-black font-mono text-[12px] font-bold uppercase tracking-wider hover:opacity-80 transition-opacity focus:outline-none focus:ring-2 focus:ring-primary/60">Subscribe</button>
+ </div>
+ <input type="hidden" name="embed" value="1">
+ <p id="updates-msg-page" role="status" aria-live="polite" class="text-sm text-on-surface-variant leading-relaxed"></p>
+ <p class="font-mono text-[11px] text-on-surface-variant leading-relaxed">One list, run on Buttondown. Your address is used for these updates only. After you subscribe, click the confirmation link in your inbox to finish. Unsubscribe any time from any email.</p>
+ </form>
+ </div>
+
+ <div class="flex flex-col gap-4">
+ <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-primary font-semibold">What lands in your inbox</span>
+ <ul class="flex flex-col gap-3 text-base text-on-surface-variant leading-relaxed">
+ <li><span class="text-paper-light font-medium">Measured results.</span> Numbers from sealed runs, with the receipt.</li>
+ <li><span class="text-paper-light font-medium">Releases.</span> New builds and papers when they ship.</li>
+ <li><span class="text-paper-light font-medium">First checks.</span> Results as they are checked, with the receipt.</li>
+ </ul>
+ </div>
+
+ <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pt-2 border-t border-white/[0.06]">
+ <a class="inline-flex items-center min-h-[44px] px-1 font-mono text-[11px] uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" href="/research/">Research</a>
+ <a class="inline-flex items-center min-h-[44px] px-1 font-mono text-[11px] uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" href="/assets/volshi-pitch-deck.pdf">Pitch deck (PDF)</a>
+ <a class="inline-flex items-center min-h-[44px] px-1 font-mono text-[11px] uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" href="/home/">Home</a>
+ </div>
+
+ </div>
+ </div>
+ </section>
+ </main>
+
+ <footer class="relative z-10 w-full border-t border-white/[0.08] py-10">
+ <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row sm:items-center justify-between gap-4 font-mono text-xs text-on-surface-variant">
+ <p>© 2026 VOLSHi. All rights reserved. · Research Triangle Park, North Carolina</p>
+ <p>Candidate Computational Law</p>
+ </div>
+ </footer>
+
+ <script>
+ (function(){
+ var form=document.getElementById('updates-form-page');
+ var msg=document.getElementById('updates-msg-page');
+ if(form){
+ var btn=form.querySelector('button[type="submit"]');
+ form.addEventListener('submit',function(e){
+ if(form.dataset.sent){e.preventDefault();return;}
+ form.dataset.sent='1';
+ btn.textContent='Subscribing';
+ });
+ window.addEventListener('pageshow',function(){delete form.dataset.sent;btn.textContent='Subscribe';});
+ }
+ if(msg){
+ var state=new URLSearchParams(window.location.search).get('state');
+ if(state==='check-inbox'||state==='confirmed'){
+ msg.classList.remove('text-on-surface-variant');
+ msg.classList.add('border','border-primary/40','bg-primary/10','px-4','py-3','text-paper-light');
+ msg.textContent=(state==='check-inbox')
+ ? 'Almost there. Check your inbox and click the confirmation link to finish signing up. If it does not arrive in a few minutes, check spam.'
+ : 'You are confirmed. Welcome to VOLSHi Updates.';
+ }
+ }
+ var nav=document.getElementById('updates-nav');
+ if(nav){
+ function navFade(){var max=nav.scrollWidth-nav.clientWidth;nav.classList.toggle('nav-fade',max>1&&nav.scrollLeft<max-1);}
+ nav.addEventListener('scroll',navFade,{passive:true});
+ window.addEventListener('resize',navFade);
+ window.addEventListener('load',navFade);
+ navFade();
+ }
+ })();
+ </script>
+
+</body></html>

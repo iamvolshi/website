@@ -798,6 +798,22 @@
  <!-- FOOTER -->
  <footer class="w-full bg-ground-deep border-t border-white/[0.08] py-12 relative z-10">
  <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-8">
+ <div class="flex flex-col gap-5 pb-8 border-b border-white/[0.06]" id="updates">
+ <div class="flex flex-col gap-2 max-w-2xl">
+ <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-primary font-semibold">VOLSHi Updates</span>
+ <h2 class="font-serif text-3xl lg:text-4xl text-paper-light leading-tight">Get VOLSHi updates</h2>
+ <p class="text-sm lg:text-base text-on-surface-variant leading-relaxed">Measured results, releases, and first checks. Sent when there is something real to report. No noise.</p>
+ </div>
+ <form id="updates-form-home" action="https://buttondown.com/api/emails/embed-subscribe/volshi" method="post" class="relative flex flex-col gap-3 max-w-xl">
+ <label for="updates-email-home" class="font-mono text-[11px] uppercase tracking-[0.18em] text-on-surface-variant">Email address</label>
+ <div class="flex flex-col sm:flex-row gap-3">
+ <input id="updates-email-home" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com" class="w-full min-h-[48px] px-4 text-base bg-surface-dark border border-white/[0.14] text-paper-light placeholder:text-on-surface-variant focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/60">
+ <button type="submit" class="inline-flex shrink-0 items-center justify-center min-h-[48px] px-7 bg-primary text-black font-mono text-[12px] font-bold uppercase tracking-wider hover:bg-primary-bright transition-colors disabled:opacity-60">Subscribe</button>
+ </div>
+ <input type="hidden" name="embed" value="1">
+ <p class="font-mono text-[11px] text-on-surface-variant leading-relaxed">One list, run on Buttondown. After you subscribe, click the confirmation link in your inbox to finish. Unsubscribe any time. <a class="underline underline-offset-2 hover:text-primary transition-colors" href="/updates/">About this list</a></p>
+ </form>
+ </div>
  <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-white/[0.06]">
  <div class="flex items-center gap-3">
  <a href="#hero" class="inline-flex items-center"><img src="../assets/img/volshilogowhite.png" alt="VOLSHi" class="h-8 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity"></a>
@@ -814,6 +830,20 @@
  </div>
  </div>
  </footer>
+
+ <script>
+ (function(){
+ var form=document.getElementById('updates-form-home');
+ if(!form)return;
+ var btn=form.querySelector('button[type="submit"]');
+ form.addEventListener('submit',function(e){
+ if(form.dataset.sent){e.preventDefault();return;}
+ form.dataset.sent='1';
+ btn.textContent='Subscribing';
+ });
+ window.addEventListener('pageshow',function(){delete form.dataset.sent;btn.textContent='Subscribe';});
+ })();
+ </script>
 
  <!-- SCRIPT -->
  <script>
