@@ -8,9 +8,14 @@ hand and verified by grep.
 - `/` landing page (hero-face splash; click goes to `/home/`).
 - `/home/`, `/the-system/`, `/katie/`, `/research/` (research + invest
   sections), `/invest/` redirects to `/research/#invest`.
+- `/updates/` — VOLSHi Updates signup page (Buttondown).
+- `/reduction/` — Footprint Reduction statement page (measured,
+  Dec 7, 2026), with its PDF at `assets/reduction-statement-dec7.pdf`.
 - `/mobile/*` mirrors for narrow viewports; desktop pages redirect
   there under 768px.
-- `/fr/` mirrors carry the French versions of the same pages.
+- French versions sit beside their pages (`home/fr/`, `katie/fr/`,
+  `the-system/fr/`, `research/fr/`, `invest/fr/`, `mobile/fr/` and
+  the mobile pages' own `fr/`), with `/fr/` as the French landing.
 - `stitch-variants/` holds superseded Stitch generations, kept for
   reference. One stale variant (home_1) was excluded: it was the only
   file containing invented research-paper titles.
