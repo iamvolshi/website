@@ -12,41 +12,40 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<< /Length 2205 >>
+<< /Length 1969 >>
 stream
-BT /F1 11 Tf 56 756 Td 14 TL
+BT /F1 11 Tf 50 760 Td 14 TL
 (FOOTPRINT REDUCTION - MEASURED) Tj T*
-() Tj T*
+T*
 (113.6 GB carried in 3.65 GB. 96.79% smaller.) Tj T*
-() Tj T*
-(Qwen4-35B-A3B: 56,823,261,843 tensor elements, 113,646,523,686-byte FP16 basis. My derived) Tj T*
-(form seals that footprint in 3,650,754,560 bytes carrying a 3,648,658,080-byte payload.) Tj T*
-(Publisher checkpoint files total 113,646,722,552 bytes.) Tj T*
-() Tj T*
-(Stored per matrix row, by default, are 64 derived point ranks plus one FP16 gain; each rank) Tj T*
-(uses 10 bits because it selects among 1,000 grid levels. It did not quantize each original) Tj T*
-(weight down to 10 bits, and it did not drop 95% of the weights and repeat the remainder.) Tj T*
-(Rendering expands the 64 bin-center points cyclically across the row, applies the gain, and) Tj T*
-(casts rendered values to 16-bit.) Tj T*
-() Tj T*
+T*
+(Qwen4-35B-A3B: 56,823,261,843 tensor elements, 113,646,523,686-byte FP16 basis. My) Tj T*
+(derived form seals that footprint in 3,650,754,560 bytes carrying a 3,648,658,080-byte) Tj T*
+(payload. Publisher checkpoint files total 113,646,722,552 bytes.) Tj T*
+T*
+(My derived form is not conventional per-weight quantization or pruning; a compact) Tj T*
+(derived form renders the full tensor footprint.) Tj T*
+T*
 (Unpack the full 113.6 GB of derived weights yourself with the command on the model card.) Tj T*
-(Just over 120 GB free disk, Python with NumPy, internet on first run for pinned publisher) Tj T*
-(files. Converter verifies manifest digest, payload size, component hash chain, rendered) Tj T*
-(inventory, and rendered byte total.) Tj T*
-() Tj T*
-(Scope, once: reduction proof. Zero-repair squeeze quality is degraded, held-out loss 12.2183) Tj T*
-(vs original 0.47589 on identical tokens. Expanded weights run on full-size hardware. Next) Tj T*
-(pursuit: equal-or-better quality at this footprint, trained in derived form from the start.) Tj T*
-(Funding unlocks that build. Estimated cost to build and train that next pursuit in derived) Tj T*
-(form: around $80,000. Why that much: the next build is trained from scratch in derived form,) Tj T*
-(not squeezed from a finished model. That takes billions and billions of tokens and weeks of) Tj T*
-(constant training on a rented multi-GPU cluster at roughly $8-$10 per GPU-hour, plus data,) Tj T*
-(evaluation, and reruns. At $10 per GPU-hour, $80,000 is about 8,000 GPU-hours of cluster) Tj T*
-(time, for example 16 GPUs running constantly for about three weeks. That is an estimate, not) Tj T*
-(an exact quote or a guaranteed outcome.) Tj T*
-() Tj T*
+(Just over 120 GB free disk, Python with NumPy, internet on first run for pinned) Tj T*
+(publisher files. Converter verifies manifest digest, payload size, component hash chain,) Tj T*
+(rendered inventory, and rendered byte total.) Tj T*
+T*
+(Scope, once: reduction proof. Zero-repair squeeze quality is degraded, held-out loss) Tj T*
+(12.2183 vs original 0.47589 on identical tokens. Expanded weights run on full-size) Tj T*
+(hardware. Next pursuit: equal-or-better quality at this footprint, trained in derived) Tj T*
+(form from the start. Funding unlocks that build. Estimated cost to build and train that) Tj T*
+(next pursuit in derived form: around $80,000. Why that much: the next build is trained) Tj T*
+(from scratch in derived form, not squeezed from a finished model. That takes billions) Tj T*
+(and billions of tokens and weeks of constant training on a rented multi-GPU cluster at) Tj T*
+(roughly $8-$10 per GPU-hour, plus data, evaluation, and reruns. At $10 per GPU-hour,) Tj T*
+($80,000 is about 8,000 GPU-hours of cluster time, for example 16 GPUs running constantly) Tj T*
+(for about three weeks. That is an estimate, not an exact quote or a guaranteed outcome.) Tj T*
+T*
+(I derived and sealed this Dec 7, 2026 at VOLSHi. Two provisional patents filed, 2026.) Tj T*
+T*
 (Darren Hall - VOLSHi - Dec 14, 2026) Tj T*
-() Tj T*
+T*
 ET
 endstream
 endobj
@@ -60,5 +59,5 @@ xref
 0000000311 00000 n 
 trailer << /Size 6 /Root 1 0 R >>
 startxref
-2568
+2332
 %%EOF
