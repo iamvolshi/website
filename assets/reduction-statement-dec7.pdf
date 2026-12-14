@@ -12,16 +12,16 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<< /Length 2214 >>
+<< /Length 2205 >>
 stream
-BT /F1 11 Tf 54 742 Td 14 TL
+BT /F1 11 Tf 56 756 Td 14 TL
 (FOOTPRINT REDUCTION - MEASURED) Tj T*
 () Tj T*
 (113.6 GB carried in 3.65 GB. 96.79% smaller.) Tj T*
 () Tj T*
-(Qwen4-35B-A3B: 56,823,261,843 tensor elements, 113,646,523,686-byte FP16 basis. Darren Hall) Tj T*
-(derived form seals that footprint in 3,650,754,560 bytes carrying a 3,648,658,080-byte) Tj T*
-(payload. Publisher checkpoint files total 113,646,722,552 bytes.) Tj T*
+(Qwen4-35B-A3B: 56,823,261,843 tensor elements, 113,646,523,686-byte FP16 basis. My derived) Tj T*
+(form seals that footprint in 3,650,754,560 bytes carrying a 3,648,658,080-byte payload.) Tj T*
+(Publisher checkpoint files total 113,646,722,552 bytes.) Tj T*
 () Tj T*
 (Stored per matrix row, by default, are 64 derived point ranks plus one FP16 gain; each rank) Tj T*
 (uses 10 bits because it selects among 1,000 grid levels. It did not quantize each original) Tj T*
@@ -60,5 +60,5 @@ xref
 0000000311 00000 n 
 trailer << /Size 6 /Root 1 0 R >>
 startxref
-2577
+2568
 %%EOF
