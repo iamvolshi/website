@@ -1,21 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Footprint Reduction — Measured | VOLSHi</title>
+<title>Footprint Reduction - Measured | VOLSHi</title>
 <style>
 body{margin:0;background:#111;color:#fff;font-family:system-ui,-apple-system,sans-serif}
 .wrap{max-width:760px;margin:0 auto;padding:56px 28px}
 .kicker{color:#f5c518;font-weight:700;letter-spacing:2px;font-size:13px;margin-bottom:20px}
 p{font-size:23px;line-height:1.5;margin:0 0 20px}
 .num{color:#f5c518;font-weight:700}
-a.btn{display:inline-block;margin-top:14px;background:#f5c518;color:#111;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none}
+a.btn{display:inline-block;margin-top:14px;margin-right:10px;background:#f5c518;color:#111;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none}
 .foot{color:#999;font-size:14px;margin-top:34px}
 </style></head><body><div class="wrap">
-<div class="kicker">FOOTPRINT REDUCTION — MEASURED</div>
-<p>The reduction is now measured end to end on a real 35-billion-weight model, Qwen4 35B A3B (<span class="num">113.6 GB down to 3.65 GB, 96.79% smaller</span>) in a sealed, runnable form.</p>
-<p>In plain terms, that model normally needs a data center. The package now fits on a laptop or a phone. Running it at that size takes the native runtime, which is in the works; today, converting it back still needs full-size hardware. The model card says the same, so the two line up.</p>
-<p>That means private conversations stay private. The model has no leash to the cloud, needs no permission from it, and sends no data outside the device.</p>
-<p>The next pursuit, equal or better quality at that size, is what funding unlocks.</p>
+<div class="kicker">FOOTPRINT REDUCTION - MEASURED</div>
+<p><span class="num">113.6 GB carried in 3.65 GB. 96.79% smaller.</span></p>
+<p>Qwen4-35B-A3B: <span class="num">56,823,261,843 tensor elements</span>, 113,646,523,686-byte FP16 basis. Darren Hall derived form seals that footprint in <span class="num">3,650,754,560 bytes</span> carrying a <span class="num">3,648,658,080-byte payload</span>. Publisher checkpoint files total 113,646,722,552 bytes.</p>
+<p>Stored per matrix row, by default, are 64 derived point ranks plus one FP16 gain; each rank uses 10 bits because it selects among 1,000 grid levels. It did not quantize each original weight down to 10 bits, and it did not drop 95% of the weights and repeat the remainder. Rendering expands the 64 bin-center points cyclically across the row, applies the gain, and casts rendered values to 16-bit.</p>
+<p>Unpack the full 113.6 GB of derived weights yourself with the command on the model card. Just over 120 GB free disk, Python with NumPy, internet on first run for pinned publisher files. Converter verifies manifest digest, payload size, component hash chain, rendered inventory, and rendered byte total.</p>
+<p>Scope, once: reduction proof. Zero-repair squeeze quality is degraded, held-out loss 12.2183 vs original 0.47589 on identical tokens. Expanded weights run on full-size hardware. Next pursuit: equal-or-better quality at this footprint, trained in derived form from the start. Funding unlocks that build. Estimated cost to build and train that next pursuit in derived form: around $80,000. Why that much: the next build is trained from scratch in derived form, not squeezed from a finished model. That takes billions and billions of tokens and weeks of constant training on a rented multi-GPU cluster at roughly $8-$10 per GPU-hour, plus data, evaluation, and reruns. At $10 per GPU-hour, $80,000 is about 8,000 GPU-hours of cluster time, for example 16 GPUs running constantly for about three weeks. That is an estimate, not an exact quote or a guaranteed outcome.</p>
+<a class="btn" href="https://huggingface.co/iamVOLSHi/qwen4-35b-a3b-derived-16bit-3.65gb">Model card and receipts</a>
 <a class="btn" href="../assets/reduction-statement-dec7.pdf">Download the statement (PDF)</a>
-<div class="foot">Darren Hall — VOLSHi — Dec 7, 2026</div>
+<div class="foot">Darren Hall - VOLSHi - Dec 14, 2026</div>
 </div></body></html>
