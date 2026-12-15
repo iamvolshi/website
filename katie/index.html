@@ -248,342 +248,18 @@ KATIE
 <div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2 border-b border-line-subtle pb-space-md">
 <div>
 <span class="font-kicker text-kicker uppercase text-primary tracking-widest">Patent Pending</span>
-<h2 class="font-headline-xl text-headline-xl text-paper-light mt-1">U.S. Provisional Patent Application No. 64/182,709</h2>
+<h2 class="font-headline-xl text-headline-xl text-paper-light mt-1">Two provisional patents filed, 2026.</h2>
 </div>
 <div class="font-telemetry-cell text-telemetry-cell text-engine-muted">
- Filed October 23, 2026 · Inventor: Darren Patrick Hall
+ Inventor: Darren Patrick Hall
  </div>
 </div>
 <p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
- The filing covers eleven mechanisms:
+ Patent pending. Capability: a sealed, checkable record of what the machine believed, when, and why.
  </p>
-<!-- 11 Mechanisms Grid -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">01</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">The sealed record</h3>
-<p class="font-body-sm text-body-sm text-engine-line">beliefs are append-only, hash-chained to the entry before them. Tampering, deletion, or a broken interval is detected by verification, which identifies the exact affected row.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">02</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">Knowledge time</h3>
-<p class="font-body-sm text-body-sm text-engine-line">a third clock: not when an event happened, and not when it arrived, but when it was known, and at what authority.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">03</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">Authority that falls without erasing</h3>
-<p class="font-body-sm text-body-sm text-engine-line">a wrong belief remains in the record while its authority collapses. The system learns without rewriting its history.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">04</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">Born registered</h3>
-<p class="font-body-sm text-body-sm text-engine-line">every kernel is assigned a Kernel ID at birth. No KID, no read, no write. What is not yet understood runs as null: registered, present, and unassigned — never invisible.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">05</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">The poison proof</h3>
-<p class="font-body-sm text-body-sm text-engine-line">the record verifies its own integrity against tampering, deletion, and interval attacks, and produces proof of each catch.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">06</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">The firewall</h3>
-<p class="font-body-sm text-body-sm text-engine-line">each source carries a damage accumulator. Past a threshold, the source continues to be recorded in full and ceases to have any effect. The attack is preserved as evidence.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">07</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">The self-healing loop</h3>
-<p class="font-body-sm text-body-sm text-engine-line">the machine reads its own record, identifies a deficiency, constructs the missing component, and integrates it.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">08</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">Parameters as deeds</h3>
-<p class="font-body-sm text-body-sm text-engine-line">a change to a kernel's parameters is recorded as a versioned event on the same identity. No component receives a new identity to escape its history.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">09</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">Snapshots, not state</h3>
-<p class="font-body-sm text-body-sm text-engine-line">any view of the present is derived from the ledger and can be re-derived identically at any time. Where a snapshot and the ledger disagree, the ledger governs.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5">
-<span class="font-telemetry-code text-primary font-bold">10</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">Pressure-pot attention</h3>
-<p class="font-body-sm text-body-sm text-engine-line">influence the system cannot consolidate accumulates per kind until it crosses an attention threshold. Attention discharges it.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle hover:border-primary/40 transition-colors flex flex-col gap-1.5 md:col-span-2 lg:col-span-1">
-<span class="font-telemetry-code text-primary font-bold">11</span>
-<h3 class="font-headline-md text-body-md text-paper-light font-semibold">Debt and the curve</h3>
-<p class="font-body-sm text-body-sm text-engine-line">outstanding deficit removes options from the injured component until it heals; a component's position on the response curve is set by design, as protection, as a sensor, or for deliberate retention.</p>
-</div>
-</div>
-</div>
-</div>
 <!-- ========================================================================= -->
-<!-- TAB 02: SCAR LAB (§4.2) -->
-<!-- ========================================================================= -->
-<div class="katie-tab-content hidden flex-col gap-space-xl" id="tab-scar-lab">
-<div class="flex flex-col gap-2 max-w-3xl">
-<span class="font-kicker text-kicker uppercase text-ruby tracking-widest">Forensic Epistemic Dynamics</span>
-<h1 class="font-headline-hero text-headline-hero text-paper-light">The Scar Lab</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant">
- Fire injuries into the field law and watch the scar form — real v1.8 dynamics.
- </p>
-</div>
-<!-- Controls & Live Readouts -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-<!-- Left Slider Panel (5 cols) -->
-<div class="lg:col-span-5 p-space-lg rounded-xl bg-surface-container-lowest border border-line-subtle shadow-xl flex flex-col gap-space-md">
-<div class="flex items-center justify-between pb-2 border-b border-line-subtle">
-<span class="font-telemetry-head text-telemetry-head text-paper-light uppercase">Injury Vector Control</span>
-<button class="font-telemetry-cell text-telemetry-cell text-primary hover:underline" onclick="resetScarDefaults()">RESET v1.8 PRESET</button>
-</div>
-<!-- Slider 1: Intensity -->
-<div class="flex flex-col gap-1">
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-engine-line">INTENSITY (I)</span>
-<span class="font-telemetry-code text-primary" id="valIntensity">0.80</span>
-</div>
-<input class="w-full accent-primary h-1 bg-surface-container-highest rounded" id="sliderIntensity" max="1" min="0" oninput="updateScarSim()" step="0.01" type="range" value="0.80">
-</div>
-<!-- Slider 2: Duration -->
-<div class="flex flex-col gap-1">
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-engine-line">DURATION (ticks)</span>
-<span class="font-telemetry-code text-primary" id="valDuration">27</span>
-</div>
-<input class="w-full accent-primary h-1 bg-surface-container-highest rounded" id="sliderDuration" max="450" min="1" oninput="updateScarSim()" step="1" type="range" value="27">
-</div>
-<!-- Slider 3: DECAY -->
-<div class="flex flex-col gap-1">
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-engine-line">DECAY FACTOR (γ)</span>
-<span class="font-telemetry-code text-primary" id="valDecay">0.70</span>
-</div>
-<input class="w-full accent-primary h-1 bg-surface-container-highest rounded" id="sliderDecay" max="1.50" min="0.05" oninput="updateScarSim()" step="0.01" type="range" value="0.70">
-</div>
-<!-- Slider 4: Recovery -->
-<div class="flex flex-col gap-1">
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-engine-line">RECOVERY RATE (ticks)</span>
-<span class="font-telemetry-code text-primary" id="valRecovery">2000</span>
-</div>
-<input class="w-full accent-primary h-1 bg-surface-container-highest rounded" id="sliderRecovery" max="4000" min="200" oninput="updateScarSim()" step="50" type="range" value="2000">
-</div>
-<!-- Slider 5: Slow τ -->
-
-<!-- Slider 6: Injury Authority -->
-<div class="flex flex-col gap-1">
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-engine-line">SLOW τ (consolidation)</span>
-<span class="font-telemetry-code text-primary" id="valSlowTau">500</span>
-</div>
-<input class="w-full accent-primary h-1 bg-surface-container-highest rounded" id="sliderSlowTau" max="2000" min="100" oninput="updateScarSim()" step="10" type="range" value="500">
-</div>
-<div class="flex flex-col gap-1">
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-engine-line">INJURY AUTHORITY</span>
-<span class="font-telemetry-code text-ruby" id="valInjuryAuth">0.30</span>
-</div>
-<input class="w-full accent-ruby h-1 bg-surface-container-highest rounded" id="sliderInjuryAuth" max="1" min="0" oninput="updateScarSim()" step="0.05" type="range" value="0.30">
-</div>
-<!-- Live Output Pills -->
-<div class="mt-2 grid grid-cols-2 gap-3 pt-3 border-t border-line-subtle">
-<div class="p-3 rounded bg-surface-container-low flex flex-col">
-<span class="font-telemetry-cell text-telemetry-cell text-engine-muted">TIME CONSTANT τ</span>
-<span class="font-headline-md text-headline-md text-paper-light font-mono" id="outTimeConstant">19.3</span>
-</div>
-<div class="p-3 rounded bg-surface-container-low flex flex-col">
-<span class="font-telemetry-cell text-telemetry-cell text-ruby">SCAR · TICKS</span>
-<span class="font-headline-md text-headline-md text-ruby-hot font-mono" id="outScarTicks">12.8</span>
-</div>
-</div>
-</div>
-<!-- Right Visualizations (7 cols) -->
-<div class="lg:col-span-7 flex flex-col gap-space-lg">
-<!-- Chart 1: Deposit Sequence Curve -->
-<div class="p-space-lg rounded-xl bg-surface-container-lowest border border-line-subtle shadow-xl flex flex-col gap-3">
-<div class="flex items-center justify-between">
-<span class="font-telemetry-head text-telemetry-head text-paper-light uppercase tracking-wider">Chart 1: Deposit Sequence Dynamics</span>
-<div class="flex items-center gap-3 font-telemetry-cell text-telemetry-cell">
-<span class="flex items-center gap-1 text-primary"><span class="w-2 h-0.5 bg-primary inline-block"></span>Fast Injured</span>
-<span class="flex items-center gap-1 text-ruby"><span class="w-2 h-0.5 bg-ruby inline-block"></span>Slow Injured</span>
-<span class="flex items-center gap-1 text-engine-muted"><span class="w-2 h-0.5 bg-engine-line inline-block border-dashed"></span>Slow Control</span>
-</div>
-</div>
-<!-- SVG Vector Field Curve -->
-<div class="w-full h-56 bg-surface-container-lowest rounded relative overflow-hidden flex items-end">
-<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 600 220">
-<!-- Grid hairlines -->
-<line stroke="#232220" stroke-width="1" x1="0" x2="600" y1="40" y2="40"></line>
-<line stroke="#232220" stroke-width="1" x1="0" x2="600" y1="110" y2="110"></line>
-<line stroke="#232220" stroke-width="1" x1="0" x2="600" y1="180" y2="180"></line>
-<line id="svgInjuryLine" stroke="#232220" stroke-dasharray="3 3" stroke-width="1" x1="180" x2="180" y1="0" y2="220"></line>
-<text fill="#4F5F5A" font-family="monospace" font-size="10" id="svgInjuryLabel" x="185" y="20">INJURY</text>
-<!-- Scar Gap Area Fill -->
-<path d="M 180 140 Q 240 180 340 160 T 560 125 L 560 100 Q 380 95 240 100 Z" fill="rgba(239, 23, 76, 0.12)" id="svgScarArea"></path>
-<!-- Slow Control Reference (dashed) -->
-<path d="M 0 100 L 180 100 Q 320 95 600 90" fill="none" id="svgSlowControl" stroke="#A8B6B1" stroke-dasharray="4 4" stroke-width="1.5"></path>
-<!-- Slow Injured (Ruby) -->
-<path d="M 0 100 L 180 100 Q 240 180 340 160 T 600 120" fill="none" id="svgSlowInjured" stroke="#EF174C" stroke-width="2.5"></path>
-<!-- Fast Injured (Gold) -->
-<path d="M 0 100 L 180 100 L 190 205 L 260 200 Q 300 110 600 90" fill="none" id="svgFastInjured" stroke="#E6C364" stroke-width="2"></path>
-</svg>
-</div>
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell text-engine-muted pt-1">
-<span>800 CLEAN</span>
-<span class="text-ruby-hot font-medium">SHADED DEFICIT = SCAR RETENTION AREA</span>
-<span>RECOVERY</span>
-</div>
-</div>
-<!-- Chart 2: Closed Form Hump across DECAY -->
-<div class="p-space-lg rounded-xl bg-surface-container-lowest border border-line-subtle shadow-xl flex flex-col gap-3">
-<div class="flex items-center justify-between">
-<span class="font-telemetry-head text-telemetry-head text-paper-light uppercase tracking-wider">Chart 2: v1.8 Closed-Form Hump across DECAY</span>
-<span class="font-telemetry-code text-telemetry-cell text-engine-muted" id="decayBadge">DECAY .70</span>
-</div>
-<div class="w-full h-44 bg-surface-container-lowest rounded relative overflow-hidden flex items-end">
-<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 600 180">
-<!-- Resonance Hump -->
-<path d="M 30 170 C 120 170 180 20 320 30 C 420 40 500 160 580 170" fill="none" id="svgHumpPath" stroke="#C9A84C" stroke-width="2.5"></path>
-<!-- Peak marker line -->
-<line id="svgDecayGuide" stroke="#EF174C" stroke-dasharray="3 3" stroke-width="1.5" x1="280" x2="280" y1="20" y2="175"></line>
-<circle cx="280" cy="27" fill="#EF174C" id="svgHumpMarker" r="4"></circle>
-
-</svg>
-</div>
-<div class="flex items-center justify-between font-telemetry-cell text-telemetry-cell text-engine-muted">
-<span>.05</span> <span>.50</span> <span>1.0</span> <span>1.5</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!-- ========================================================================= -->
-<!-- TAB 03: CURVE BENCH (§4.3) -->
-<!-- ========================================================================= -->
-<div class="katie-tab-content hidden flex-col gap-space-xl" id="tab-curve-bench">
-<div class="flex flex-col gap-2 max-w-3xl">
-<span class="font-kicker text-kicker uppercase text-primary tracking-widest">KT visuals · 03</span>
-<h1 class="font-headline-hero text-headline-hero text-paper-light">The Curve Bench</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant">
- Every pool gets its own curve. Insults and compliments don't scar the same — drag the control points and watch the grudge respond. Curves are illustrative of the walkthrough design (variable nudge, dynamic tail, per-pool curves); depth decay uses the validated v1.8 slow rate.
- </p>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-<!-- Left Curve Editor (7 cols) -->
-<div class="lg:col-span-7 p-space-lg rounded-xl bg-surface-container-lowest border border-line-subtle shadow-xl flex flex-col gap-space-md">
-<div class="flex items-center justify-between border-b border-line-subtle pb-3">
-<!-- Pool Switcher -->
-<div class="flex items-center gap-2">
-<button class="pool-btn px-3 py-1.5 rounded font-telemetry-head text-telemetry-cell bg-ruby/15 text-ruby-hot border border-ruby/40" onclick="setCurvePool('insults', this)">
- Pool: Insults
- </button>
-<button class="pool-btn px-3 py-1.5 rounded font-telemetry-head text-telemetry-cell bg-surface-container text-on-surface-variant hover:text-paper-light" onclick="setCurvePool('compliments', this)">
- Pool: Compliments
- </button>
-</div>
-<span class="font-telemetry-cell text-telemetry-cell text-engine-muted font-mono" id="curveTitle">Nudge per consecutive insult</span>
-</div>
-<!-- Interactive SVG Curve Canvas -->
-<div class="w-full h-72 bg-ground-deep rounded-lg relative overflow-hidden p-4 flex flex-col justify-between">
-<div class="flex justify-between font-telemetry-cell text-telemetry-cell text-engine-muted">
-<span id="curveEyebrow">Pool · insults</span>
-<span id="curveLegend">ticks added</span>
-</div>
-<svg class="w-full h-48 my-auto" id="benchCurveSvg" viewBox="0 0 500 200">
-        <line x1="40" y1="175" x2="490" y2="175" stroke="#232220" stroke-width="1.5"></line>
-        <line x1="40" y1="15" x2="40" y2="175" stroke="#232220" stroke-width="1.5"></line>
-        <line x1="151.25" y1="15" x2="151.25" y2="175" stroke="#1a1918" stroke-width="1"></line>
-        <line x1="262.5" y1="15" x2="262.5" y2="175" stroke="#1a1918" stroke-width="1"></line>
-        <line x1="373.75" y1="15" x2="373.75" y2="175" stroke="#1a1918" stroke-width="1"></line>
-        <line x1="485" y1="15" x2="485" y2="175" stroke="#1a1918" stroke-width="1"></line>
-        <line x1="40" y1="131.9" x2="490" y2="131.9" stroke="#1a1918" stroke-width="1"></line>
-        <line x1="40" y1="88.9" x2="490" y2="88.9" stroke="#1a1918" stroke-width="1"></line>
-        <line x1="40" y1="45.8" x2="490" y2="45.8" stroke="#1a1918" stroke-width="1"></line>
-        <line x1="40" y1="20" x2="490" y2="20" stroke="#1a1918" stroke-width="1"></line>
-        <text x="40" y="190" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="middle">0</text>
-        <text x="151.25" y="190" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="middle">5</text>
-        <text x="262.5" y="190" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="middle">10</text>
-        <text x="373.75" y="190" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="middle">15</text>
-        <text x="485" y="190" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="middle">20</text>
-        <text x="34" y="178" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="end">0</text>
-        <text x="34" y="135" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="end">25</text>
-        <text x="34" y="92" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="end">50</text>
-        <text x="34" y="49" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="end">75</text>
-        <text x="34" y="23" fill="#6b6862" font-size="9" font-family="monospace" text-anchor="end">90</text>
-        <line id="curvePosLine" stroke="#E6C364" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"></line>
-        <path d="" fill="none" id="curveBenchPath" stroke="#EF174C" stroke-width="3"></path>
-        <circle id="curvePosDot" r="5" fill="#E6C364" stroke="#060607" stroke-width="2" visibility="hidden"></circle>
-        <g id="curvePointsG"></g>
-      </svg>
-<div class="flex justify-between font-telemetry-cell text-telemetry-cell text-engine-muted">
-<span>0</span>
-<span class="text-primary">consecutive events</span>
-<span>20</span>
-</div>
-</div>
-<div class="font-body-sm text-body-sm text-on-surface-variant p-3 rounded bg-surface-container-low/50" id="curveNote">Drag the points. X is the consecutive-insult count, Y is the ticks each insult adds to the grudge. Steeper = the grudge deepens faster the longer it goes on.</div>
-      <div class="flex gap-2">
-        <button class="px-3 py-1.5 rounded font-telemetry-head text-telemetry-cell bg-surface-container text-on-surface-variant hover:text-paper-light" onclick="resetCurve()">Reset this curve</button>
-        <button class="px-3 py-1.5 rounded font-telemetry-head text-telemetry-cell bg-surface-container text-on-surface-variant hover:text-paper-light" onclick="resetGrudge()">Reset grudge</button>
-      </div>
-</div>
-<!-- Right: The Grudge Simulator (5 cols) -->
-<div class="lg:col-span-5 p-space-lg rounded-xl bg-surface-container-lowest border border-line-subtle shadow-xl flex flex-col justify-between gap-space-lg">
-<div>
-<div class="flex items-center justify-between border-b border-line-subtle pb-3">
-<span class="font-telemetry-head text-telemetry-head text-paper-light uppercase tracking-wider">The Grudge Simulator</span>
-
-</div>
-<!-- Big Number Readout -->
-<div class="my-6 text-center flex flex-col items-center">
-<span class="font-kicker text-kicker uppercase text-engine-line">Calculated Retained Grudge</span>
-<div class="font-headline-hero text-headline-hero text-paper-light font-mono mt-1" id="grudgeTicksDisplay">
- 0 <span class="text-headline-lg font-sans text-engine-muted">ticks</span>
-</div>
-<span class="font-telemetry-cell text-telemetry-cell text-ruby-hot mt-1" id="grudgeDescriptor">No grudge held. Offend to start one.</span>
-</div>
-<!-- Dual Split Bars -->
-<div class="flex flex-col gap-4">
-<!-- Surface Bar -->
-<div class="flex flex-col gap-1.5">
-<div class="flex justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-paper-light">Surface · what it shows</span>
-<span class="font-mono text-primary" id="surfacePercent">0 ticks</span>
-</div>
-<div class="w-full h-3 bg-surface-container-high rounded-full overflow-hidden">
-<div class="h-full bg-primary transition-all duration-300" id="barSurface" style="width: 0%"></div>
-</div>
-</div>
-<!-- Depth Bar -->
-<div class="flex flex-col gap-1.5">
-<div class="flex justify-between font-telemetry-cell text-telemetry-cell">
-<span class="text-paper-light">Depth · what it holds</span>
-<span class="font-mono text-ruby" id="depthPercent">0 ticks</span>
-</div>
-<div class="w-full h-3 bg-surface-container-high rounded-full overflow-hidden">
-<div class="h-full bg-ruby transition-all duration-300" id="barDepth" style="width: 0%"></div>
-</div>
-</div>
-</div>
-</div>
-<div class="font-body-sm text-body-sm text-on-surface-variant p-3 rounded bg-surface-container-low/50">Surface clears in a handful of ticks — depth decays at the validated slow rate (λ = 0.002, ~500 ticks to turn over). Apology fixes what it shows fast; what it holds takes ~80× longer. That's the v1.8 debt finding, running live.</div>
-      <div class="flex flex-wrap items-end gap-1 min-h-6" id="grudgeHistory"><span class="font-telemetry-cell text-telemetry-cell text-engine-muted">offend or make right to begin</span></div>
-      <!-- Interactive Action Buttons -->
-<div class="grid grid-cols-3 gap-2 pt-4 border-t border-line-subtle">
-<button class="py-2.5 px-3 rounded bg-ruby/15 text-ruby-hot border border-ruby/30 hover:bg-ruby hover:text-paper-light transition-all font-telemetry-head text-telemetry-cell uppercase tracking-wider" onclick="triggerGrudgeAction('offend')">
- Offend
- </button>
-<button class="py-2.5 px-3 rounded bg-primary/15 text-primary border border-primary/30 hover:bg-primary hover:text-on-primary transition-all font-telemetry-head text-telemetry-cell uppercase tracking-wider" onclick="triggerGrudgeAction('repair')">
- Make right
- </button>
-<button class="py-2.5 px-3 rounded bg-surface-container text-paper-light hover:bg-surface-container-high transition-all font-telemetry-head text-telemetry-cell uppercase tracking-wider" onclick="triggerGrudgeAction('tick')">
- Pass 100t
- </button>
-</div>
-</div>
-</div>
-</div>
-<!-- ========================================================================= -->
+<div class="katie-tab-content hidden flex-col gap-space-xl" id="tab-scar-lab"><p>Scar and curve dynamics are patent pending. Parameters withheld. Capability: the record shows what changed, when, and why.</p></div>
+<div class="katie-tab-content hidden flex-col gap-space-xl" id="tab-curve-bench"><p>Curve parameters withheld. Patent pending.</p></div>
 <!-- TAB 04: KERNEL & KID (§4.4) -->
 <!-- ========================================================================= -->
 <div class="katie-tab-content hidden flex-col gap-space-xl" id="tab-kernel">
@@ -708,17 +384,17 @@ KATIE
 <div class="p-space-lg rounded-xl bg-surface-container-low border-l-4 border-primary flex flex-col md:flex-row md:items-center justify-between gap-4">
 <div>
 <span class="font-kicker text-kicker uppercase text-primary">Field Proof</span>
-<h2 class="font-headline-lg text-headline-lg text-paper-light">"It runs on a phone"</h2>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Validated edge compilation with zero cloud dependencies.</p>
+<h2 class="font-headline-lg text-headline-lg text-paper-light">Phone validation is next</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Edge compilation, zero cloud dependencies. Physical phone validation pending.</p>
 </div>
 <div class="flex flex-wrap items-center gap-6 font-mono text-telemetry-head">
 <div class="flex flex-col">
-<span class="text-primary text-headline-md font-bold">27,074</span>
-<span class="text-engine-muted text-telemetry-cell">asserts / sec</span>
+<span class="text-primary text-headline-md font-bold">—</span>
+<span class="text-engine-muted text-telemetry-cell">throughput receipt pending</span>
 </div>
 <div class="flex flex-col">
-<span class="text-primary text-headline-md font-bold">14,434</span>
-<span class="text-engine-muted text-telemetry-cell">promotions / sec</span>
+<span class="text-primary text-headline-md font-bold">—</span>
+<span class="text-engine-muted text-telemetry-cell">receipt pending</span>
 </div>
 <div class="flex flex-col">
 <span class="text-primary text-headline-md font-bold">&lt; 0.5 ms</span>
@@ -870,50 +546,17 @@ KATIE
 <span class="font-telemetry-code text-ruby font-bold">03. KATIE could unlock the end of the black box.</span>
 <p class="font-body-sm text-body-sm text-on-surface-variant">Not by making intelligence simple, but by making it answerable. Every conclusion opens into the chain of knowledge, authority, and change beneath it.</p>
 </div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">04. KATIE could unlock forensics without guesswork.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Reconstruct exactly what a machine believed and did after the fact—an evidence trail no operator, update, or later certainty can rewrite.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">05. KATIE could unlock audits worthy of the name.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Independent auditors could verify an agent's entire belief history, not merely inspect its outputs or accept the explanation it composes afterward.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">06. KATIE could unlock accountability with teeth.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Actions tied to the belief that authorized them. Beliefs tied to their source. Responsibility stops dissolving between model, operator, policy, and time.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">07. KATIE could unlock trust that is earned.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Machines gain responsibility as their recorded judgment proves itself in the world—and lose authority when the record says they should.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">08. KATIE could unlock agents whose past they cannot outrun.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">No silent revision. No convenient amnesia. A wrong belief can collapse without vanishing, leaving the world able to see what the machine did while it held power.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">09. KATIE could unlock safer autonomy.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Deploy capable agents without surrendering the trail behind their choices. Intervene earlier, localize failure faster, and expand freedom only where the record warrants it.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">10. KATIE could unlock regulation machines can actually satisfy.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Grounded in durable evidence: provenance, decision state, authority changes, and the exact knowledge available at the moment of action.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">11. KATIE could unlock repair instead of reset.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">When a system fails, it can learn without pretending the failure never happened—preserving the wound, the correction, and the path back to trust.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">12. KATIE could unlock science inside the machine.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Researchers could compare belief trajectories, test interventions, and study how authority moves through an intelligence—not from anecdotes, but from the record itself.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">13. KATIE could unlock institutions that remember.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Hospitals, courts, networks, and public systems could keep not just decisions, but the knowledge state that made each decision possible.</p>
-</div>
-<div class="p-4 rounded-lg bg-surface-container-low border border-line-subtle flex flex-col gap-1">
-<span class="font-telemetry-code text-ruby font-bold">14. KATIE could unlock civilization's memory carried forward.</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Knowledge with lineage. Wisdom with context. A future that inherits not only what we concluded, but what we once believed, how we were wrong, and why we changed.</p>
-</div>
+
+
+
+
+
+
+
+
+
+
+
 </div>
 
       <div class="flex flex-col gap-1 pt-2">
@@ -1135,233 +778,6 @@ KATIE
  document.getElementById('ledgerClockK').textContent = 'k = ' + val;
  }
 
- // Tab 02: Scar Lab Dynamics
- // Scar Lab — real v1.8 dynamics, ported from the original KT Scar Lab.
-var SCAR_TAU_C = 13.5, SCAR_G = 0.70, SCAR_KAPPA = 0.095, SCAR_SLOW_W = 8, SCAR_WIN = 500, SCAR_THR = 5 * Math.PI / 180, SCAR_N_A = 800;
-function scarClosedForm(dec, L) {
-  var tau = SCAR_TAU_C / dec, expK = Math.exp(SCAR_KAPPA), betas = [], sumSin = 0, sumCos = 0, k;
-  for (k = 0; k < L; k++) {
-    var recency = Math.exp(-k / tau), z = recency + expK * (1 - recency), fkx = recency / z, fky = expK * (1 - recency) / z;
-    var beta = Math.atan2(1 + SCAR_G * (fky + SCAR_SLOW_W * (sumSin / SCAR_WIN)), SCAR_G * fkx);
-    betas.push(beta); sumSin += Math.sin(beta); sumCos += Math.cos(beta);
-  }
-  var aSum = 0;
-  for (var a = L + 1; a <= L + SCAR_N_A; a++) aSum += Math.exp(-a / tau);
-  var bw = 0, bx = 0, by = 0;
-  for (k = 0; k < L; k++) {
-    var w = Math.exp(-(L - k) / tau) * Math.exp(SCAR_KAPPA * Math.cos(betas[k]));
-    bw += w; bx += w * Math.cos(betas[k]); by += w * Math.sin(betas[k]);
-  }
-  var wTot = expK * aSum + bw, fy0 = by / wTot, fx0 = (expK * aSum + bx) / wTot;
-  function returnTicks(authority) {
-    var sx = ((SCAR_WIN - L) * authority + sumCos) / SCAR_WIN, d = 1 + SCAR_G * (fx0 + SCAR_SLOW_W * sx), arg = SCAR_G * fy0 / (SCAR_THR * d);
-    return arg > 1 ? tau * Math.log(arg) : 0;
-  }
-  return Math.max(0, returnTicks(0.3)) - Math.max(0, returnTicks(1));
-}
-function scarTraces(i, L, dec, recTicks, slowTau, injAuth) {
-  var tau = SCAR_TAU_C / dec, alpha = Math.exp(-1 / tau), sl = 1 - Math.exp(-1 / slowTau), fastI = 0, fastC = 0, slowI = 0, slowC = 0, fastPoints = [], controlFastPoints = [], slowPoints = [], controlPoints = [];
-  var clean = 800, total = clean + L + recTicks;
-  for (var n = 0; n <= total; n++) {
-    var inInjury = n >= clean && n < clean + L, authorityI = inInjury ? injAuth : 1, sI = i * authorityI, sC = i;
-    fastI = alpha * fastI + (1 - alpha) * sI; fastC = alpha * fastC + (1 - alpha) * sC;
-    slowI = (1 - sl) * slowI + sl * (authorityI * sI);
-    slowC = (1 - sl) * slowC + sl * sC;
-    fastPoints.push(fastI); controlFastPoints.push(fastC); slowPoints.push(slowI); controlPoints.push(slowC);
-  }
-  return { fast: fastPoints, controlFast: controlFastPoints, slow: slowPoints, control: controlPoints, total: total, clean: clean };
-}
-function scarLinePath(points, w, h, x0, y0, yMax) {
-  return points.map(function (v, i) { var x = x0 + i * (w / (points.length - 1)); var y = y0 - (v / yMax) * h; return (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1); }).join(' ');
-}
-function scarAreaPath(top, bottom, w, h, x0, y0, yMax) {
-  var a = top.map(function (v, i) { return [(x0 + i * w / (top.length - 1)), (y0 - v / yMax * h)]; });
-  var b = bottom.map(function (v, i) { return [(x0 + i * w / (bottom.length - 1)), (y0 - v / yMax * h)]; }).reverse();
-  return a.concat(b).map(function (p, i) { return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' ') + ' Z';
-}
-function updateScarSim() {
-  var intensity = parseFloat(document.getElementById('sliderIntensity').value);
-  var duration = parseInt(document.getElementById('sliderDuration').value, 10);
-  var decay = parseFloat(document.getElementById('sliderDecay').value);
-  var recovery = parseInt(document.getElementById('sliderRecovery').value, 10);
-  var slowTau = parseInt(document.getElementById('sliderSlowTau').value, 10);
-  var injuryAuth = parseFloat(document.getElementById('sliderInjuryAuth').value);
-  document.getElementById('valIntensity').textContent = intensity.toFixed(2);
-  document.getElementById('valDuration').textContent = duration;
-  document.getElementById('valDecay').textContent = decay.toFixed(2);
-  document.getElementById('valRecovery').textContent = recovery;
-  document.getElementById('valSlowTau').textContent = slowTau;
-  document.getElementById('valInjuryAuth').textContent = injuryAuth.toFixed(2);
-  var tau = SCAR_TAU_C / decay, scar = scarClosedForm(decay, duration);
-  document.getElementById('outTimeConstant').textContent = tau.toFixed(1);
-  document.getElementById('outScarTicks').textContent = scar.toFixed(1);
-  var badge = document.getElementById('decayBadge');
-  if (badge) badge.textContent = 'DECAY ' + decay.toFixed(2);
-  var traces = scarTraces(intensity, duration, decay, recovery, slowTau, injuryAuth);
-  document.getElementById('svgScarArea').setAttribute('d', scarAreaPath(traces.control, traces.slow, 600, 120, 0, 210, 1));
-  document.getElementById('svgSlowControl').setAttribute('d', scarLinePath(traces.control, 600, 120, 0, 210, 1));
-  document.getElementById('svgSlowInjured').setAttribute('d', scarLinePath(traces.slow, 600, 120, 0, 210, 1));
-  document.getElementById('svgFastInjured').setAttribute('d', scarLinePath(traces.fast, 600, 120, 0, 210, 1));
-  var injuryX = 800 / traces.total * 600;
-  var line = document.getElementById('svgInjuryLine');
-  line.setAttribute('x1', injuryX.toFixed(1)); line.setAttribute('x2', injuryX.toFixed(1));
-  document.getElementById('svgInjuryLabel').setAttribute('x', (injuryX + 5).toFixed(1));
-  var sliderDecay = document.getElementById('sliderDecay');
-  var dMin = parseFloat(sliderDecay.min), dMax = parseFloat(sliderDecay.max);
-  var steps = Math.round((dMax - dMin) / 0.01), humpValues = [], m;
-  for (m = 0; m <= steps; m++) humpValues.push(scarClosedForm(dMin + m * 0.01, duration));
-  var humpMax = Math.max.apply(null, humpValues.concat([0.001])), plotMax = humpMax * 1.08;
-  document.getElementById('svgHumpPath').setAttribute('d', scarLinePath(humpValues, 600, 150, 0, 175, plotMax));
-  var mx = (decay - dMin) / (dMax - dMin) * 600, my = 175 - scar / plotMax * 150;
-  var marker = document.getElementById('svgHumpMarker');
-  marker.setAttribute('cx', mx.toFixed(1)); marker.setAttribute('cy', my.toFixed(1));
-  var guide = document.getElementById('svgDecayGuide');
-  guide.setAttribute('x1', mx.toFixed(1)); guide.setAttribute('x2', mx.toFixed(1));
-}
-updateScarSim();
-
-function resetScarDefaults() {
- document.getElementById('sliderIntensity').value = 0.80;
- document.getElementById('sliderDuration').value = 27;
- document.getElementById('sliderDecay').value = 0.70;
- document.getElementById('sliderRecovery').value = 2000;
- document.getElementById('sliderSlowTau').value = 500;
- document.getElementById('sliderInjuryAuth').value = 0.30;
- updateScarSim();
- }
-
- // Tab 03: Curve Bench & Grudge Simulator
- var grudgeDepth = 0, grudgeSurface = 0, grudgeConsecI = 0, grudgeConsecC = 0, grudgeHistory = [];
-  function renderGrudge() {
-    var cap = Math.max(grudgeDepth, grudgeSurface, 1);
-    document.getElementById('grudgeTicksDisplay').innerHTML = Math.round(grudgeDepth) + ' <span class="text-headline-lg font-sans text-engine-muted">ticks</span>';
-    document.getElementById('surfacePercent').textContent = Math.round(grudgeSurface) + ' ticks';
-    document.getElementById('depthPercent').textContent = Math.round(grudgeDepth) + ' ticks';
-    document.getElementById('barSurface').style.width = (grudgeSurface / cap * 100) + '%';
-    document.getElementById('barDepth').style.width = (grudgeDepth / cap * 100) + '%';
-    var desc = document.getElementById('grudgeDescriptor');
-    if (grudgeDepth <= 0.5 && grudgeSurface <= 0.5) { desc.textContent = 'No grudge held. Offend to start one.'; }
-    else { desc.textContent = 'Consecutive offenses: ' + grudgeConsecI + ' · next insult adds ' + Math.round(curveAt(curvePts.insults, grudgeConsecI + 1)) + ' ticks.'; }
-    var posLine = document.getElementById('curvePosLine'), posDot = document.getElementById('curvePosDot');
-    var n = curvePool === 'insults' ? grudgeConsecI : grudgeConsecC;
-    if (n > 0) {
-      var pts = curvePts[curvePool];
-      posLine.setAttribute('x1', curveX(n)); posLine.setAttribute('x2', curveX(n));
-      posLine.setAttribute('y1', 15); posLine.setAttribute('y2', CURVE_Y0);
-      posLine.setAttribute('visibility', 'visible');
-      posDot.setAttribute('cx', curveX(n)); posDot.setAttribute('cy', curveY(curveAt(pts, n)));
-      posDot.setAttribute('visibility', 'visible');
-    } else { posLine.setAttribute('visibility', 'hidden'); posDot.setAttribute('visibility', 'hidden'); }
-    var strip = document.getElementById('grudgeHistory');
-    if (strip) {
-      if (!grudgeHistory.length) { strip.innerHTML = '<span class="font-telemetry-cell text-telemetry-cell text-engine-muted">offend or make right to begin</span>'; }
-      else {
-        strip.innerHTML = '';
-        grudgeHistory.slice(-40).forEach(function(h) {
-          var b = document.createElement('div');
-          b.className = 'w-1.5 h-6 rounded-sm ' + (h.kind === 'insult' ? 'bg-ruby' : h.kind === 'mend' ? 'bg-primary' : 'bg-surface-container-high');
-          b.title = h.tip;
-          strip.appendChild(b);
-        });
-      }
-    }
-  }
-  function triggerGrudgeAction(action) {
-    if (action === 'offend') {
-      grudgeConsecI++; grudgeConsecC = 0;
-      var add = curveAt(curvePts.insults, grudgeConsecI);
-      grudgeDepth += add; grudgeSurface = grudgeDepth;
-      grudgeHistory.push({ kind: 'insult', tip: 'insult #' + grudgeConsecI + ' +' + Math.round(add) + ' ticks' });
-    } else if (action === 'repair') {
-      if (!(grudgeDepth <= 0.5 && grudgeSurface <= 0.5)) {
-        grudgeConsecC++; grudgeConsecI = 0;
-        var relief = Math.min(grudgeDepth, curveAt(curvePts.compliments, grudgeConsecC));
-        grudgeDepth -= relief; grudgeSurface = grudgeDepth;
-        grudgeHistory.push({ kind: 'mend', tip: 'make-right #' + grudgeConsecC + ' \u2212' + Math.round(relief) + ' ticks' });
-      }
-    } else if (action === 'tick') {
-      grudgeSurface *= Math.exp(-100 / 3); grudgeDepth *= Math.exp(-100 / 500);
-      if (grudgeSurface < 0.5) grudgeSurface = 0;
-      if (grudgeDepth < 0.5) grudgeDepth = 0;
-      grudgeHistory.push({ kind: 'tick', tip: '100 ticks passed' });
-    }
-    renderGrudge();
-  }
-  function resetGrudge() { grudgeDepth = 0; grudgeSurface = 0; grudgeConsecI = 0; grudgeConsecC = 0; grudgeHistory = []; renderGrudge(); }
-
- var CURVE_X0 = 40, CURVE_Y0 = 175, CURVE_PW = 445, CURVE_PH = 155, CURVE_XMAX = 20, CURVE_YMAX = 90;
-  var CURVE_DEFAULTS = { insults: [[0,2],[1,5],[2,9],[4,16],[7,28],[11,45],[16,65],[20,80]], compliments: [[0,12],[1,9],[2,7],[4,5],[8,3],[14,1]] };
-  var curvePool = 'insults';
-  var curvePts = { insults: CURVE_DEFAULTS.insults.map(function(p) { return p.slice(); }), compliments: CURVE_DEFAULTS.compliments.map(function(p) { return p.slice(); }) };
-  function curveX(px) { return CURVE_X0 + px / CURVE_XMAX * CURVE_PW; }
-  function curveY(py) { return CURVE_Y0 - py / CURVE_YMAX * CURVE_PH; }
-  function curveAt(pts, x) {
-    if (x <= pts[0][0]) return pts[0][1];
-    for (var i = 1; i < pts.length; i++) {
-      if (x <= pts[i][0]) { var a = pts[i-1], b = pts[i]; return a[1] + (b[1]-a[1]) * (x-a[0]) / (b[0]-a[0]); }
-    }
-    return pts[pts.length-1][1];
-  }
-  var curveCircles = [];
-  function drawCurve() {
-    var pts = curvePts[curvePool];
-    var d = '';
-    for (var x = 0; x <= CURVE_XMAX; x += 0.25) { d += (x === 0 ? 'M' : 'L') + curveX(x).toFixed(1) + ' ' + curveY(curveAt(pts, x)).toFixed(1) + ' '; }
-    var path = document.getElementById('curveBenchPath');
-    path.setAttribute('d', d);
-    path.setAttribute('stroke', curvePool === 'insults' ? '#EF174C' : '#E6C364');
-    var g = document.getElementById('curvePointsG');
-    var svg = document.getElementById('benchCurveSvg');
-    // Persistent circles: recreating them on every redraw kills the pointer
-    // capture mid-drag, so the dragged point never follows the pointer.
-    while (curveCircles.length < pts.length) {
-      var nc = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      nc.setAttribute('r', 6);
-      nc.setAttribute('stroke', '#060607'); nc.setAttribute('stroke-width', 2);
-      nc.style.cursor = 'grab';
-      nc.addEventListener('pointerdown', function(e) {
-        var c = e.currentTarget;
-        e.preventDefault();
-        try { c.setPointerCapture(e.pointerId); } catch (err) {}
-        function move(ev) {
-          var live = curvePts[curvePool]; var i = c._curveIdx;
-          var r = svg.getBoundingClientRect();
-          var sx = (ev.clientX - r.left) / r.width * 500, sy = (ev.clientY - r.top) / r.height * 200;
-          var lo = i > 0 ? live[i-1][0] + 0.5 : 0, hi = i < live.length - 1 ? live[i+1][0] - 0.5 : CURVE_XMAX;
-          var nx = Math.min(hi, Math.max(lo, (sx - CURVE_X0) / CURVE_PW * CURVE_XMAX));
-          var ny = Math.min(CURVE_YMAX, Math.max(0, Math.round((CURVE_Y0 - sy) / CURVE_PH * CURVE_YMAX)));
-          live[i][0] = Math.round(nx * 2) / 2; live[i][1] = ny;
-          drawCurve(); renderGrudge();
-        }
-        function up() { window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); window.removeEventListener('pointercancel', up); }
-        window.addEventListener('pointermove', move);
-        window.addEventListener('pointerup', up);
-        window.addEventListener('pointercancel', up);
-      });
-      g.appendChild(nc);
-      curveCircles.push(nc);
-    }
-    while (curveCircles.length > pts.length) { g.removeChild(curveCircles.pop()); }
-    pts.forEach(function(p, i) {
-      var c = curveCircles[i];
-      c._curveIdx = i;
-      c.setAttribute('cx', curveX(p[0])); c.setAttribute('cy', curveY(p[1]));
-      c.setAttribute('fill', curvePool === 'insults' ? '#EF174C' : '#E6C364');
-    });
-    document.getElementById('curveEyebrow').textContent = 'Pool · ' + curvePool;
-    document.getElementById('curveTitle').textContent = curvePool === 'insults' ? 'Nudge per consecutive insult' : 'Relief per consecutive make-right';
-    document.getElementById('curveLegend').textContent = curvePool === 'insults' ? 'ticks added' : 'ticks removed';
-    document.getElementById('curveNote').textContent = curvePool === 'insults' ? 'Drag the points. X is the consecutive-insult count, Y is the ticks each insult adds to the grudge. Steeper = the grudge deepens faster the longer it goes on.' : 'Drag the points. X is the consecutive make-right count, Y is the ticks each one removes from the grudge. Front-loaded = the first apology counts most.';
-  }
-  function setCurvePool(pool, el) {
-    var buttons = document.querySelectorAll('.pool-btn');
-    buttons.forEach(function(b) { b.classList.remove('bg-ruby/15', 'text-ruby-hot', 'border', 'border-ruby/40', 'bg-primary/15', 'text-primary', 'border-primary/40'); b.classList.add('bg-surface-container', 'text-on-surface-variant'); });
-    if (pool === 'insults') { el.classList.add('bg-ruby/15', 'text-ruby-hot', 'border', 'border-ruby/40'); }
-    else { el.classList.add('bg-primary/15', 'text-primary', 'border-primary/40'); }
-    curvePool = pool; drawCurve(); renderGrudge();
-  }
-  function resetCurve() { curvePts[curvePool] = CURVE_DEFAULTS[curvePool].map(function(p) { return p.slice(); }); drawCurve(); renderGrudge(); }
-
  // Tab 04: Kernel Presets
  function setKernelPreset(name, el) {
     var buttons = document.querySelectorAll('.preset-btn');
@@ -1500,7 +916,7 @@ function resetScarDefaults() {
   renderGrudge();
   renderCRM('acct-002', 'cust_name');
  </script>
-</div></div></main><footer class="w-full bg-ground-deep border-t border-gold-glass-stroke py-space-xl relative overflow-hidden"><div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-space-lg"><div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pb-space-lg border-b border-line-subtle"><div class="flex items-center gap-space-sm"><a href="/home/" class="inline-flex items-center"><img src="../assets/img/volshilogowhite.png" alt="VOLSHi" class="h-8 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity"></a></div><div class="flex flex-col gap-1 font-telemetry-cell text-telemetry-cell text-engine-line lg:items-end"><a class="hover:text-primary transition-colors whitespace-nowrap" href="https://doi.org/10.5281/zenodo.23137456" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.23137456</a><a class="hover:text-primary transition-colors whitespace-nowrap" href="https://doi.org/10.5281/zenodo.23198458" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.23198458</a><span class="whitespace-nowrap">U.S. Prov. Pat. App. 64/182,709</span></div></div><div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm font-telemetry-cell text-telemetry-cell text-on-surface-variant"><p>© 2026 VOLSHi. All rights reserved. · Research Triangle Park, North Carolina</p><p class="text-engine-muted">Candidate Computational Law</p><button id="conn-meter-btn" onmouseenter="openConnPanel()" onclick="openConnPanel()" class="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-engine-muted hover:text-primary transition-colors"><span id="conn-dot" class="w-1.5 h-1.5 rounded-full bg-zinc-500"></span><span>Ping</span><span id="conn-meter" class="text-paper-light normal-case tracking-normal">—</span></button></div></div></footer>
+</div></div></main><footer class="w-full bg-ground-deep border-t border-gold-glass-stroke py-space-xl relative overflow-hidden"><div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-space-lg"><div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pb-space-lg border-b border-line-subtle"><div class="flex items-center gap-space-sm"><a href="/home/" class="inline-flex items-center"><img src="../assets/img/volshilogowhite.png" alt="VOLSHi" class="h-8 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity"></a></div><div class="flex flex-col gap-1 font-telemetry-cell text-telemetry-cell text-engine-line lg:items-end"><a class="hover:text-primary transition-colors whitespace-nowrap" href="https://doi.org/10.5281/zenodo.23137456" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.23137456</a><a class="hover:text-primary transition-colors whitespace-nowrap" href="https://doi.org/10.5281/zenodo.23198458" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.23198458</a><span class="whitespace-nowrap">Two provisional patents filed, 2026.</span></div></div><div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm font-telemetry-cell text-telemetry-cell text-on-surface-variant"><p>© 2026 VOLSHi. All rights reserved. · Research Triangle Park, North Carolina</p><p class="text-engine-muted">Candidate Computational Law</p><button id="conn-meter-btn" onmouseenter="openConnPanel()" onclick="openConnPanel()" class="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-engine-muted hover:text-primary transition-colors"><span id="conn-dot" class="w-1.5 h-1.5 rounded-full bg-zinc-500"></span><span>Ping</span><span id="conn-meter" class="text-paper-light normal-case tracking-normal">—</span></button></div></div><p style="text-align:center;padding:12px"><a href="https://sanefuture.tech">Live demo: sanefuture.tech</a> · <a href="mailto:info@volshi.com">info@volshi.com</a></p></footer>
 
 
 
