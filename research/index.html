@@ -567,7 +567,7 @@
  </a>
 </div>
 </div>
-<!-- Inline Script for Accordion & Easter Egg Interactions -->
+<!-- Inline Script for Accordion Interactions -->
 <script>
  function toggleStep(index) {
  const cards = document.querySelectorAll('#accordion-group .step-card');
@@ -587,35 +587,6 @@
  });
  }
 
- // Triple Click Handler for Easter Egg Modal
- (function initEasterEgg() {
- const trigger = document.getElementById('secret-watermark');
- const modal = document.getElementById('easter-egg-modal');
- let clickCount = 0;
- let timer = null;
-
- if (!trigger || !modal) return;
-
- trigger.addEventListener('click', function(e) {
- e.preventDefault();
- clickCount++;
- clearTimeout(timer);
-
- if (clickCount >= 3) {
- modal.classList.remove('hidden');
- clickCount = 0;
- } else {
- timer = setTimeout(() => {
- clickCount = 0;
- }, 600);
- }
- });
- })();
-
- function closeSecretModal() {
- const modal = document.getElementById('easter-egg-modal');
- if (modal) modal.classList.add('hidden');
- }
  </script>
 </div></main><footer class="w-full bg-ground-deep border-t border-gold-glass-stroke py-space-xl relative overflow-hidden"><div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-space-lg"><div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pb-space-lg border-b border-line-subtle"><div class="flex items-center gap-space-sm"><a href="/home/" class="inline-flex items-center"><img src="../assets/img/volshilogowhite.png" alt="VOLSHi" class="h-8 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity"></a></div><div class="flex flex-col gap-1 font-telemetry-cell text-telemetry-cell text-engine-line lg:items-end"><a class="hover:text-primary transition-colors whitespace-nowrap" href="https://doi.org/10.5281/zenodo.23137456" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.23137456</a><a class="hover:text-primary transition-colors whitespace-nowrap" href="https://doi.org/10.5281/zenodo.24450290" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.24450290</a><span class="whitespace-nowrap">Two provisional patents filed, 2026.</span></div></div><div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm font-telemetry-cell text-telemetry-cell text-on-surface-variant"><p>© 2026 VOLSHi. All rights reserved. · Research Triangle Park, North Carolina</p><p class="text-engine-muted">Candidate Computational Law</p><button id="conn-meter-btn" onmouseenter="openConnPanel()" onclick="openConnPanel()" class="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-engine-muted hover:text-primary transition-colors"><span id="conn-dot" class="w-1.5 h-1.5 rounded-full bg-zinc-500"></span><span>Ping</span><span id="conn-meter" class="text-paper-light normal-case tracking-normal">—</span></button></div></div><p style="text-align:center;padding:12px"><a href="https://sanefuture.tech">Live demo: sanefuture.tech</a> · <a href="mailto:info@volshi.com">info@volshi.com</a></p></footer>
 
