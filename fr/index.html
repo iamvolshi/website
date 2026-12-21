@@ -148,10 +148,10 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       var k = (Math.random() * (j + 1)) | 0;
       var tmp = order[j]; order[j] = order[k]; order[k] = tmp;
     }
-    // Green eye first: eye column tiles 8/13/18 revealed at load, eye
-    // clears at every aspect ratio (tile row moves with viewport height)
+    // Green eye first: full eye column 8/13/18/23 revealed at load, eye
+    // clears phone through 32:9 ultrawide (tile row moves with viewport height)
     // before any line rotates. The rest of the face clears tile by tile.
-    order = [8, 13, 18].concat(order.filter(function(n){ return n !== 8 && n !== 13 && n !== 18; }));
+    order = [8, 13, 18, 23].concat(order.filter(function(n){ return n !== 8 && n !== 13 && n !== 18 && n !== 23; }));
     var NS = 'http://www.w3.org/2000/svg';
     order.forEach(function(n, oi){
       var r = document.createElementNS(NS, 'rect');
@@ -159,9 +159,9 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       r.setAttribute('y', (((n / 5) | 0) * 0.2).toFixed(2));
       r.setAttribute('width', '0.2');
       r.setAttribute('height', '0.2');
-      r.style.display = oi < 3 ? 'block' : 'none';
+      r.style.display = oi < 4 ? 'block' : 'none';
       clip.appendChild(r);
-      if(oi >= 3) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
+      if(oi >= 4) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
     });
   })();
   function cycleTargets(){
