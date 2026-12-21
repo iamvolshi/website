@@ -85,7 +85,7 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       <span class="hidden sm:block font-telemetry text-[11px] tracking-[0.14em] uppercase text-on-surface-variant/80">Research Triangle Park · NC</span>
     </div>
     <div class="flex flex-1 items-center">
-      <h1 class="landing-headline max-w-2xl font-headline text-[42px] leading-[1.04] md:text-[68px] text-paper-light">99 % plus petit. 101 % meilleur.</h1>
+      <h1 class="landing-headline max-w-2xl font-headline text-[42px] leading-[1.04] md:text-[68px] text-paper-light">Même travail. 96 % d'énergie en moins.</h1>
     </div>
     <div>
       <p class="landing-enter flex items-center gap-3 font-telemetry text-[12px] tracking-[0.22em] uppercase text-primary">
@@ -123,10 +123,10 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
 <script>
 (function(){
   var LINES = [
-    "99 % plus petit. 101 % meilleur.",
-    "Nous construisons l'identité.",
-    "Ce qu'elle croyait. Au registre.",
-    "Réparations mesurées en millisecondes.",
+    "Même travail. 96 % d'énergie en moins.",
+    "99 % plus petit. Meilleur.",
+    "Ce qu'elle croyait. Quand. Pourquoi. Au registre.",
+    "Le leader de la technologie IA verte.",
     "Nous construisons ce qui compte."
   ];
   var h = document.querySelector('.landing-headline');
@@ -147,16 +147,19 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       var k = (Math.random() * (j + 1)) | 0;
       var tmp = order[j]; order[j] = order[k]; order[k] = tmp;
     }
+    // Green eye first: tile 18 sits over the eyeball, revealed at load
+    // before any line rotates. The rest of the face clears tile by tile.
+    order = [18].concat(order.filter(function(n){ return n !== 18; }));
     var NS = 'http://www.w3.org/2000/svg';
-    order.forEach(function(n){
+    order.forEach(function(n, oi){
       var r = document.createElementNS(NS, 'rect');
       r.setAttribute('x', ((n % 5) * 0.2).toFixed(2));
       r.setAttribute('y', (((n / 5) | 0) * 0.2).toFixed(2));
       r.setAttribute('width', '0.2');
       r.setAttribute('height', '0.2');
-      r.style.display = 'none';
+      r.style.display = oi === 0 ? 'block' : 'none';
       clip.appendChild(r);
-      tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
+      if(oi > 0) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
     });
   })();
   function cycleTargets(){
