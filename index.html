@@ -45,19 +45,22 @@ tailwind.config = { darkMode: "class", theme: { extend: {
   .landing-img { animation: face-slide 1.6s cubic-bezier(.22,.61,.36,1) both; will-change: transform; }
   @keyframes face-slide { from { transform: scale(1.12) translateX(3%); } to { transform: scale(1) translateX(0); } }
   .landing-headline { text-shadow: 0 2px 28px rgba(6,6,7,.55); }
-  @media (max-width: 767px) { .landing-headline { font-size: 38px; max-width: 64vw; } }
+  @media (max-width: 767px) { h1.landing-headline { font-size: 34px; max-width: 60vw; } }
+  @media (max-width: 380px) { h1.landing-headline { font-size: 30px; } }
   .landing-headline .w { display: inline-block; white-space: nowrap; }
   .landing-headline .ltr { display: inline-block; opacity: 0; filter: blur(8px); transform: translateY(8px); transition: opacity .5s ease, filter .5s ease, transform .5s ease; }
   .landing-headline.in .ltr { opacity: 1; filter: blur(0); transform: none; }
   #sparkle-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
   .digital-scan { display: none; }
-  .digital-start .landing-img-base { filter: grayscale(0.9) contrast(1.3) brightness(0.85); }
+  .digital-start .landing-img-base { filter: grayscale(1) contrast(1.15) brightness(0.5); }
   .digital-start .digital-scan { display: block; background-color: rgba(20,40,80,.14); background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 1px, transparent 1px 3px); }
   .landing-img-human { display: none; clip-path: url(#face-reveal); }
   .digital-start .landing-img-human { display: block; }
   a.landing-link:focus-visible { outline: 2px solid #e6c364; outline-offset: -2px; }
   @media (prefers-reduced-motion: reduce) {
     .landing-enter, .landing-fade, .landing-img { animation: none; }
+    .digital-start .landing-img-base { filter: none; }
+    .digital-start .landing-img-human, .digital-start .digital-scan { display: none; }
     .end-name, .end-name.show { transition: none; }
   }
 </style>
@@ -73,7 +76,7 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
 </style>
 </head>
 <body class="bg-ground-deep">
-<a href="/home/" class="landing-link landing-fade group relative block w-full overflow-hidden" style="height:100vh; height:100dvh;" aria-label="Enter the VOLSHi site">
+<a href="/home/" class="landing-link digital-start landing-fade group relative block w-full overflow-hidden" style="height:100vh; height:100dvh;" aria-label="Enter the VOLSHi site">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="face-reveal" clipPathUnits="objectBoundingBox"></clipPath></defs></svg>
   <img src="assets/img/hero-face-green-v1.jpg" alt="" fetchpriority="high" class="landing-img landing-img-base absolute inset-0 h-full w-full object-cover" style="object-position:60% 30%;">
   <div class="digital-scan absolute inset-0" aria-hidden="true"></div>
@@ -142,6 +145,7 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
   link.classList.add('digital-start');
   var clip = document.querySelector('#face-reveal');
   var tileQueue = [];
+  var tileRects = {}, eyeTileNow = -1, batchRevealed = {};
   (function(){
     var order = [];
     for(var i = 0; i < 25; i++) order.push(i);
@@ -170,7 +174,9 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       r.setAttribute('height', '0.2');
       r.style.display = oi === 0 ? 'block' : 'none';
       clip.appendChild(r);
-      if(oi > 0) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
+      tileRects[n] = r;
+      if(oi === 0) eyeTileNow = n;
+      if(oi > 0) tileQueue.push({ n: n, rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
     });
   })();
   function cycleTargets(){
@@ -178,6 +184,7 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
     var batch = tileQueue.splice(0, 5);
     if(batch.length){
       batch.forEach(function(t){
+        batchRevealed[t.n] = true;
         pts.push({ x: t.cx * window.innerWidth, y: t.cy * window.innerHeight, rect: t.rect });
       });
     } else {
@@ -317,7 +324,24 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
     }, 750);
   }
   resize();
-  window.addEventListener('resize', function(){ resize(); seed(); });
+  window.addEventListener('resize', function(){
+    resize(); seed();
+    var vw2 = window.innerWidth, vh2 = window.innerHeight;
+    var sc2 = Math.max(vw2 / 900, vh2 / 1800);
+    var dw2 = 900 * sc2, dh2 = 1800 * sc2;
+    var ex2 = ((vw2 - dw2) * 0.6 + 0.728 * dw2) / vw2;
+    var ey2 = ((vh2 - dh2) * 0.3 + 0.374 * dh2) / vh2;
+    var nt = Math.max(0, Math.min(4, Math.floor(ey2 * 5))) * 5 + Math.max(0, Math.min(4, Math.floor(ex2 * 5)));
+    if(nt !== eyeTileNow && !batchRevealed[nt]){
+      if(!batchRevealed[eyeTileNow] && tileRects[eyeTileNow]){
+        tileRects[eyeTileNow].style.display = 'none';
+        tileQueue.push({ n: eyeTileNow, rect: tileRects[eyeTileNow], cx: ((eyeTileNow % 5) + 0.5) * 0.2, cy: (((eyeTileNow / 5) | 0) + 0.5) * 0.2 });
+      }
+      tileQueue = tileQueue.filter(function(t){ return t.n !== nt; });
+      if(tileRects[nt]) tileRects[nt].style.display = 'block';
+      eyeTileNow = nt;
+    }
+  });
   seed();
   frame();
   show(0);
