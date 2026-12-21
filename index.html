@@ -61,6 +61,15 @@ tailwind.config = { darkMode: "class", theme: { extend: {
   }
 </style>
 <link rel="icon" type="image/png" href="/assets/img/volshi-favicon.png">
+
+<style id="sane-green-creep">
+::selection{background:#14532d;color:#f5f2ed}
+header{box-shadow:inset 0 -2px 0 rgba(20,83,45,.55)}
+.gold-glow{background:radial-gradient(circle at 50% 10%,rgba(201,168,76,.12),transparent 60%),radial-gradient(circle at 85% 0%,rgba(20,83,45,.20),transparent 55%)!important}
+footer{border-top:2px solid rgba(20,83,45,.65)!important}
+div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!important}
+.sane-creep-strip{background:linear-gradient(100deg,#0d2b1d 0%,#123524 55%,#3d0a14 100%);border-top:1px solid rgba(201,168,76,.4);border-bottom:1px solid rgba(201,168,76,.25)}
+</style>
 </head>
 <body class="bg-ground-deep">
 <a href="/home/" class="landing-link landing-fade group relative block w-full overflow-hidden" style="height:100vh; height:100dvh;" aria-label="Enter the VOLSHi site">
@@ -302,5 +311,6 @@ tailwind.config = { darkMode: "class", theme: { extend: {
   var timer = setInterval(next, 4000);
 })();
 </script>
+<div aria-hidden="true" style="position:fixed;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#14532d,#c9a84c,#5b0f1d);z-index:60;pointer-events:none"></div>
 </body>
 </html>
