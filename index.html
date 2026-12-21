@@ -149,10 +149,18 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       var k = (Math.random() * (j + 1)) | 0;
       var tmp = order[j]; order[j] = order[k]; order[k] = tmp;
     }
-    // Green eye first: full eye column 8/13/18/23 revealed at load, eye
-    // clears phone through 32:9 ultrawide (tile row moves with viewport height)
-    // before any line rotates. The rest of the face clears tile by tile.
-    order = [8, 13, 18, 23].concat(order.filter(function(n){ return n !== 8 && n !== 13 && n !== 18 && n !== 23; }));
+    // Green eye first: ONE square over the eyeball opens at load, face
+    // otherwise fully dark. Eye tile computed from viewport aspect:
+    // source eye 72.8% x, 37.4% y, image 900x1800, cover, position 60% 30%.
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var sc = Math.max(vw / 900, vh / 1800);
+    var dw = 900 * sc, dh = 1800 * sc;
+    var ex = ((vw - dw) * 0.6 + 0.728 * dw) / vw;
+    var ey = ((vh - dh) * 0.3 + 0.374 * dh) / vh;
+    var ecol = Math.max(0, Math.min(4, Math.floor(ex * 5)));
+    var erow = Math.max(0, Math.min(4, Math.floor(ey * 5)));
+    var eyeTile = erow * 5 + ecol;
+    order = [eyeTile].concat(order.filter(function(n){ return n !== eyeTile; }));
     var NS = 'http://www.w3.org/2000/svg';
     order.forEach(function(n, oi){
       var r = document.createElementNS(NS, 'rect');
@@ -160,9 +168,9 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       r.setAttribute('y', (((n / 5) | 0) * 0.2).toFixed(2));
       r.setAttribute('width', '0.2');
       r.setAttribute('height', '0.2');
-      r.style.display = oi < 4 ? 'block' : 'none';
+      r.style.display = oi === 0 ? 'block' : 'none';
       clip.appendChild(r);
-      if(oi >= 4) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
+      if(oi > 0) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
     });
   })();
   function cycleTargets(){
