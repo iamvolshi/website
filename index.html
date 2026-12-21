@@ -45,6 +45,7 @@ tailwind.config = { darkMode: "class", theme: { extend: {
   .landing-img { animation: face-slide 1.6s cubic-bezier(.22,.61,.36,1) both; will-change: transform; }
   @keyframes face-slide { from { transform: scale(1.12) translateX(3%); } to { transform: scale(1) translateX(0); } }
   .landing-headline { text-shadow: 0 2px 28px rgba(6,6,7,.55); }
+  @media (max-width: 767px) { .landing-headline { font-size: 38px; max-width: 64vw; } }
   .landing-headline .w { display: inline-block; white-space: nowrap; }
   .landing-headline .ltr { display: inline-block; opacity: 0; filter: blur(8px); transform: translateY(8px); transition: opacity .5s ease, filter .5s ease, transform .5s ease; }
   .landing-headline.in .ltr { opacity: 1; filter: blur(0); transform: none; }
