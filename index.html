@@ -42,8 +42,8 @@ tailwind.config = { darkMode: "class", theme: { extend: {
   .logo-leaving { opacity: 0; transition: opacity .7s ease; }
   .landing-fade { animation: landing-in 900ms ease-out both; }
   @keyframes landing-in { from { opacity: 0; } to { opacity: 1; } }
-  .landing-img { animation: face-slide 4s cubic-bezier(.22,.61,.36,1) both; will-change: transform; }
-  @keyframes face-slide { from { transform: scale(1.7) translateX(16%); } to { transform: scale(1) translateX(0); } }
+  .landing-img { animation: face-slide 1.6s cubic-bezier(.22,.61,.36,1) both; will-change: transform; }
+  @keyframes face-slide { from { transform: scale(1.12) translateX(3%); } to { transform: scale(1) translateX(0); } }
   .landing-headline { text-shadow: 0 2px 28px rgba(6,6,7,.55); }
   .landing-headline .w { display: inline-block; white-space: nowrap; }
   .landing-headline .ltr { display: inline-block; opacity: 0; filter: blur(8px); transform: translateY(8px); transition: opacity .5s ease, filter .5s ease, transform .5s ease; }
@@ -87,6 +87,7 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
     <div class="flex flex-1 items-center">
       <h1 class="landing-headline max-w-2xl font-headline text-[42px] leading-[1.04] md:text-[68px] text-paper-light">Same work. 96% less energy.</h1>
     </div>
+    <p class="font-telemetry text-[10px] md:text-[11px] leading-relaxed text-on-surface-variant/80 max-w-md" style="margin-top:-8px">Energy used: SANE 1,704 instead of normal 39,703. Matched test on the same RTX graphics card, SANE versus dense. Exact outputs both times. Energy in joules, GPU board.</p>
     <div>
       <p class="landing-enter flex items-center gap-3 font-telemetry text-[12px] tracking-[0.22em] uppercase text-primary">
         <span class="inline-block h-px w-10 bg-primary/80"></span>
@@ -125,7 +126,7 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
   var LINES = [
     "Same work. 96% less energy.",
     "99% smaller. Better.",
-    "What it believed. When. Why. On the record.",
+    "True agent accountability.",
     "The leader in green AI technology.",
     "We build what matters."
   ];
@@ -147,9 +148,10 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       var k = (Math.random() * (j + 1)) | 0;
       var tmp = order[j]; order[j] = order[k]; order[k] = tmp;
     }
-    // Green eye first: tile 18 sits over the eyeball, revealed at load
+    // Green eye first: eye column tiles 8/13/18 revealed at load, eye
+    // clears at every aspect ratio (tile row moves with viewport height)
     // before any line rotates. The rest of the face clears tile by tile.
-    order = [18].concat(order.filter(function(n){ return n !== 18; }));
+    order = [8, 13, 18].concat(order.filter(function(n){ return n !== 8 && n !== 13 && n !== 18; }));
     var NS = 'http://www.w3.org/2000/svg';
     order.forEach(function(n, oi){
       var r = document.createElementNS(NS, 'rect');
@@ -157,9 +159,9 @@ div.rounded-xl:hover,div.rounded-lg:hover{border-color:rgba(34,139,74,.45)!impor
       r.setAttribute('y', (((n / 5) | 0) * 0.2).toFixed(2));
       r.setAttribute('width', '0.2');
       r.setAttribute('height', '0.2');
-      r.style.display = oi === 0 ? 'block' : 'none';
+      r.style.display = oi < 3 ? 'block' : 'none';
       clip.appendChild(r);
-      if(oi > 0) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
+      if(oi >= 3) tileQueue.push({ rect: r, cx: ((n % 5) + 0.5) * 0.2, cy: (((n / 5) | 0) + 0.5) * 0.2 });
     });
   })();
   function cycleTargets(){
